@@ -73,3 +73,10 @@
 ## [Phase 5.1] Bash Jitter Wrapper
 * **Status:** Completed
 * **Completed:** Wrote `run_scraper.sh` wrapper script. Implemented randomized macro-timing jitter (1 to 15 minutes) via bash `sleep` to mask automated execution signatures. Verified virtual environment activation and execution cascade.
+
+## [Phase 5.2] The Crontab Scheduler
+* **Status:** Completed
+* **Completed:** Configured native macOS `crontab` to execute the bash wrapper every 4 hours.
+
+---
+**Phase 5 Complete. Backend Architecture Finalized.**
