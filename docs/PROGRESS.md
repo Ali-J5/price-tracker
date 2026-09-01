@@ -80,3 +80,19 @@
 
 ---
 **Phase 5 Complete. Backend Architecture Finalized.**
+
+## NOTES FOR PAUSING SCARAPER
+# Operations & Maintenance 
+
+## Cron Job (Scraper Automation) Management
+The Python scraper runs as a background task via macOS `crontab`.
+
+* **View the schedule:** Run `crontab -l` in the terminal.
+* **Edit/Pause the schedule:** Run `crontab -e`. To temporarily pause the scraper, add a `#` at the beginning of the cron line to comment it out. Save and exit (`:wq`).
+* **Kill the schedule:** Run `crontab -r` to permanently remove the automated task.
+* **View execution logs:** Run `tail -f worker/cron.log` to see real-time output and verify the scraper is running properly.
+
+
+## [Phase 6.1] React + Vite Frontend Scaffolding
+* **Status:** Completed
+* **Completed:** Pivoted from static HTML to a decoupled React Single Page Application (SPA). Scaffolded environment using Vite. Installed and configured Tailwind CSS. Set up Vite proxy to route `/api` requests to the Spring Boot backend on port 8080 to avoid CORS issues.

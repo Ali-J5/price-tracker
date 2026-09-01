@@ -1,0 +1,88 @@
+--- Starting Price Tracker Job ---
+Sun Aug 30 16:00:00 CDT 2026
+Applying macro-jitter: Sleeping for 185 seconds before executing...
+Waking up and activating Python environment...
+Running scraper...
+Fetching items from API...
+Found 2 items. Spinning up stealth browser...
+
+--> Checking Item #1: Sony Headphones
+    [ERROR] Failed to extract price: Locator.inner_text: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("span.a-price span.a-offscreen").first
+
+    [DELAY] Sleeping for 8.24 seconds to simulate human behavior...
+
+--> Checking Item #2: Apple AirPods
+    [SUCCESS] Price: $249.0
+    [SAVED] Price logged to database.
+
+Scraping run complete!
+--- Job Complete ---
+--- Starting Price Tracker Job ---
+Mon Aug 31 12:00:00 CDT 2026
+Applying macro-jitter: Sleeping for 569 seconds before executing...
+Waking up and activating Python environment...
+Running scraper...
+Fetching items from API...
+Found 2 items. Spinning up stealth browser...
+
+--> Checking Item #1: Sony Headphones
+    [ERROR] Failed to extract price: Locator.inner_text: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("span.a-price span.a-offscreen").first
+
+    [DELAY] Sleeping for 6.33 seconds to simulate human behavior...
+
+--> Checking Item #2: Apple AirPods
+    [ERROR] Failed to extract price: Locator.inner_text: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("span.a-price span.a-offscreen").first
+
+
+Scraping run complete!
+--- Job Complete ---
+--- Starting Price Tracker Job ---
+Mon Aug 31 16:00:00 CDT 2026
+Applying macro-jitter: Sleeping for 306 seconds before executing...
+Waking up and activating Python environment...
+Running scraper...
+Fetching items from API...
+Found 2 items. Spinning up stealth browser...
+
+--> Checking Item #1: Sony Headphones
+    [ERROR] Failed to extract price: Locator.inner_text: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("span.a-price span.a-offscreen").first
+
+    [DELAY] Sleeping for 5.88 seconds to simulate human behavior...
+
+--> Checking Item #2: Apple AirPods
+    [SUCCESS] Price: $249.0
+    [SAVED] Price logged to database.
+
+Scraping run complete!
+--- Job Complete ---
+--- Starting Price Tracker Job ---
+Mon Aug 31 20:00:53 CDT 2026
+Applying macro-jitter: Sleeping for 531 seconds before executing...
+Waking up and activating Python environment...
+Running scraper...
+Fetching items from API...
+Found 2 items. Spinning up stealth browser...
+
+--> Checking Item #1: Sony Headphones
+    [ERROR] Failed to extract price: Locator.inner_text: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("span.a-price span.a-offscreen").first
+
+    [DELAY] Sleeping for 8.05 seconds to simulate human behavior...
+
+--> Checking Item #2: Apple AirPods
+    [ERROR] Failed to extract price: Locator.inner_text: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("span.a-price span.a-offscreen").first
+
+
+Scraping run complete!
+--- Job Complete ---
