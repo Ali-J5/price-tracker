@@ -86,3 +86,26 @@ Call log:
 
 Scraping run complete!
 --- Job Complete ---
+--- Starting Price Tracker Job ---
+Tue Sep  1 16:00:00 CDT 2026
+Applying macro-jitter: Sleeping for 503 seconds before executing...
+Waking up and activating Python environment...
+Running scraper...
+Fetching items from API...
+Found 2 items. Spinning up stealth browser...
+
+--> Checking Item #1: Sony Headphones
+    [ERROR] Failed to extract price: Locator.inner_text: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("span.a-price span.a-offscreen").first
+
+    [DELAY] Sleeping for 4.89 seconds to simulate human behavior...
+
+--> Checking Item #2: Apple AirPods
+    [ERROR] Failed to extract price: Locator.inner_text: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("span.a-price span.a-offscreen").first
+
+
+Scraping run complete!
+--- Job Complete ---
