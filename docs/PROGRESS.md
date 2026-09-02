@@ -96,3 +96,12 @@ The Python scraper runs as a background task via macOS `crontab`.
 ## [Phase 6.1] React + Vite Frontend Scaffolding
 * **Status:** Completed
 * **Completed:** Pivoted from static HTML to a decoupled React Single Page Application (SPA). Scaffolded environment using Vite. Installed and configured Tailwind CSS. Set up Vite proxy to route `/api` requests to the Spring Boot backend on port 8080 to avoid CORS issues.
+
+## [Phase 6.2] Frontend UI Polish
+* **Status:** Completed
+* **Completed:** Applied a custom design system using Tailwind CSS, incorporating warm neutral palettes, diffused shadows, and serif typography (Lora) to create an editorial-style interface. 
+
+---
+**PROJECT VERSION 1 COMPLETE.**
+**Architecture:** PostgreSQL (Docker) -> Java Spring Boot API -> Python Playwright Scraper (Cron) -> React SPA (Vite/Tailwind).
+
